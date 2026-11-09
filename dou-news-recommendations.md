@@ -2,6 +2,11 @@
 
 [Watch and subscribe](https://www.youtube.com/@DOU_youtube)
 
+## [ВЕЛИКІ ГРОШІ, ВЕЛИКІ ЗЛАМИ | Українські супутники та крипторинок — DOU News #275](https://www.youtube.com/watch?v=N5UPRMgBFgQ)
+
+- Critical thinking https://x.com/addyosmani/status/2117512471930167377
+- How to be more ambitious https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/
+
 ## [Україна виходить у космос | Червоний день для AI | Скорочення в IT — DOU News #274](https://www.youtube.com/watch?v=Q7Oh3kTvgK8)
 
 - LocalWiki https://edjefferson.com/localwiki/
