@@ -2,6 +2,11 @@
 
 [Watch and subscribe](https://www.youtube.com/@DOU_youtube)
 
+## [Скандал у NVIDIA | Рекорд для українського MilTech | AI на $1,4 трлн — DOU News #276](https://www.youtube.com/watch?v=DEviAsf7JDI)
+
+- Watched Earth https://www.watched.earth/
+- Foldable Flight https://www.foldableflight.com/
+
 ## [ВЕЛИКІ ГРОШІ, ВЕЛИКІ ЗЛАМИ | Українські супутники та крипторинок — DOU News #275](https://www.youtube.com/watch?v=N5UPRMgBFgQ)
 
 - Critical thinking https://x.com/addyosmani/status/2117512471930167377
