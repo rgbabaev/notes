@@ -2,6 +2,16 @@
 
 [Watch and subscribe](https://www.youtube.com/@DOU_youtube)
 
+## [Оборонка отримала більше броні | Україна легалізує крипту | Хуанг повернувся — DOU News #278](https://www.youtube.com/watch?v=n5bK76ivsfY)
+
+- GPU Partner https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth
+- Mechanical Pencil https://mechanical-pencil.com/
+
+## [Маск проти України? | Anthropic на Nasdaq | GTA VI захоплює світ — DOU News #277](https://www.youtube.com/watch?v=O3gLCMDePJ0)
+
+- Berrry wine https://wine-assembly.berrry.app/?_bhlid=46a0ada21c7c97cd76a8cad5f740e720e5370e79
+- Thinking Machines Lab https://thinkingmachines.ai/news/inkling-2-mini/
+
 ## [Скандал у NVIDIA | Рекорд для українського MilTech | AI на $1,4 трлн — DOU News #276](https://www.youtube.com/watch?v=DEviAsf7JDI)
 
 - Watched Earth https://www.watched.earth/
