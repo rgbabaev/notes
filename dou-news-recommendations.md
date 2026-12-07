@@ -2,6 +2,11 @@
 
 [Watch and subscribe](https://www.youtube.com/@DOU_youtube)
 
+## [Запоріжжя без Claude | Злам MacPaw | Bitcoin обвалився — DOU News #279](https://www.youtube.com/watch?v=wWTx5yDGrik)
+
+- HUMAN md https://www.human-md.ai/
+- The Organizational AI Gap https://www.oneusefulthing.org/p/the-organizational-ai-gap
+
 ## [Оборонка отримала більше броні | Україна легалізує крипту | Хуанг повернувся — DOU News #278](https://www.youtube.com/watch?v=n5bK76ivsfY)
 
 - GPU Partner https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth
