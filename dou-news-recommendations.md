@@ -2,6 +2,13 @@
 
 [Watch and subscribe](https://www.youtube.com/@DOU_youtube)
 
+## [Переможці The Game Awards | Скільки дадуть на оборонку | DeepSeek готується до IPO — DOU News #280](https://www.youtube.com/watch?v=Kdua2cGAxxc)
+
+- State of AI 2026 від OpenRouter https://openrouter.ai/state-of-ai/2026
+- Wuben G5 https://www.google.com/search?q=Wuben+G5
+- Olight Oclip 2 Pro https://www.google.com/search?q=Olight+Oclip+2+Pro
+- RovyVon Aurora A8 https://www.google.com/search?q=RovyVon+Aurora+A8
+
 ## [Запоріжжя без Claude | Злам MacPaw | Bitcoin обвалився — DOU News #279](https://www.youtube.com/watch?v=wWTx5yDGrik)
 
 - HUMAN md https://www.human-md.ai/
